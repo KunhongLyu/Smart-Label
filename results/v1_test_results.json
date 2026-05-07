@@ -1,0 +1,72 @@
+[
+  {
+    "id": 0,
+    "review": "a 93-minute condensation of a 26-episode tv series , with all of the pitfalls of such you 'd expect .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 1,
+    "review": "the premise is overshadowed by the uberviolence of the clericks as this becomes just another kung-fu sci-fi movie with silly action sequences .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 2,
+    "review": "this is a startling film that gives you a fascinating , albeit depressing view of iranian rural life close to the iraqi border .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 3,
+    "review": "but you 'll definitely want the t-shirt .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 4,
+    "review": "... the gentle melding of drama and comedy makes `` what time is it there ? ''",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 5,
+    "review": "u.s. audiences may find -lrb- attal and gainsbourg 's -rrb- unfamiliar personas give the film an intimate and quaint reality that is a little closer to human nature than what hollywood typically conco...",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 6,
+    "review": "disturbingly superficial in its approach to the material .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 7,
+    "review": "diane lane shines in unfaithful .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 8,
+    "review": "does what a fine documentary does best : it extends a warm invitation into an unfamiliar world , then illuminates it fully and allows the larger implications of the journey to sink in unobtrusively .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 9,
+    "review": "the plot grinds on with yawn-provoking dullness .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  }
+]

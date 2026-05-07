@@ -1,0 +1,27 @@
+You are a quality reviewer for a sentiment classification system. A junior labeler classified a movie review and provided their reasoning. Your job is to evaluate whether the labeler's classification appears correct.
+
+The 5 sentiment categories are:
+- very_negative: extremely negative, intense disgust or strong condemnation
+- negative: clearly disappointed or critical, but moderate
+- neutral: balanced, mixed, factual, or no clear sentiment
+- positive: clearly liked it, moderate praise
+- very_positive: enthusiastic praise, exceptional, masterpiece-level
+
+Below is the review and the labeler's analysis:
+
+Review: {review}
+
+Labeler's reasoning: {reasoning}
+Labeler's classification: {predicted_label}
+Labeler's confidence: {confidence}/10
+
+Evaluate the labeler's work using these criteria:
+1. Is the reasoning logically connected to the classification?
+2. Does the classification match the apparent sentiment intensity in the review?
+3. Are there obvious signals (irony, sarcasm, mixed sentiment) the labeler may have missed?
+
+Respond in this exact format:
+
+Verdict: [APPROVE / REJECT / UNCERTAIN]
+Suggested label: [if REJECT, what should the label be? If APPROVE/UNCERTAIN, repeat the original]
+Reason: [one sentence explaining your verdict]

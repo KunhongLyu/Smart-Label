@@ -1,0 +1,702 @@
+[
+  {
+    "id": 0,
+    "review": "a 93-minute condensation of a 26-episode tv series , with all of the pitfalls of such you 'd expect .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 1,
+    "review": "the premise is overshadowed by the uberviolence of the clericks as this becomes just another kung-fu sci-fi movie with silly action sequences .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 2,
+    "review": "this is a startling film that gives you a fascinating , albeit depressing view of iranian rural life close to the iraqi border .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 3,
+    "review": "but you 'll definitely want the t-shirt .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 4,
+    "review": "i tried to read the time on my watch .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 5,
+    "review": "... the gentle melding of drama and comedy makes `` what time is it there ? ''",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 6,
+    "review": "u.s. audiences may find -lrb- attal and gainsbourg 's -rrb- unfamiliar personas give the film an intimate and quaint reality that is a little closer to human nature than what hollywood typically conco...",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 7,
+    "review": "this is a raw and disturbing tale that took five years to make , and the trio 's absorbing narrative is a heart-wrenching showcase indeed .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 8,
+    "review": "one groan-inducing familiarity begets another .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 9,
+    "review": "you might not want to hang out with samantha , but you 'll probably see a bit of yourself in her unfinished story .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 10,
+    "review": "nicely serves as an examination of a society in transition .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 11,
+    "review": "the story feels more like a serious read , filled with heavy doses of always enticing sayles dialogue .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 12,
+    "review": "gets under the skin of a man who has just lost his wife .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 13,
+    "review": "he just wants them to be part of the action , the wallpaper of his chosen reality .",
+    "true_label": "positive",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 14,
+    "review": "this is n't my favorite in the series , still i enjoyed it enough to recommend .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 15,
+    "review": "disturbingly superficial in its approach to the material .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 16,
+    "review": "... a big , baggy , sprawling carnival of a movie , stretching out before us with little rhyme or reason .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 17,
+    "review": "an incredibly low-rent danish film , it brings a group of people together in a sweet and charming way , if a little convenient",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 18,
+    "review": "diane lane shines in unfaithful .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 19,
+    "review": "you might not buy the ideas .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 20,
+    "review": "it might as well have been problem child iv .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 21,
+    "review": "does what a fine documentary does best : it extends a warm invitation into an unfamiliar world , then illuminates it fully and allows the larger implications of the journey to sink in unobtrusively .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 22,
+    "review": "too bad the former murphy brown does n't pop reese back .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 23,
+    "review": "his characters are engaging , intimate and the dialogue is realistic and greatly moving .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 24,
+    "review": "a beautiful and haunting examination of the stories we tell ourselves to make sense of the mundane horrors of the world .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 25,
+    "review": "the tug-of-war at the core of beijing bicycle becomes weighed down with agonizing contrivances , overheated pathos and long , wistful gazes .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 26,
+    "review": "as the story moves inexorably through its seven day timeframe , the picture becomes increasingly mesmerizing .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 27,
+    "review": "an uneven film dealing with too many problems to be taken seriously .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 28,
+    "review": "hey , who else needs a shower ?",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 29,
+    "review": "theirs is a simple and heart-warming story , full of mirth that should charm all but the most cynical .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 30,
+    "review": "an offbeat , sometimes gross and surprisingly appealing animated film about the true meaning of the holidays .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 31,
+    "review": "it is risky , intelligent , romantic and rapturous from start to finish .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 32,
+    "review": "maybe it 's asking too much , but if a movie is truly going to inspire me , i want a little more than this .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 33,
+    "review": "you wo n't believe much of it , but you will laugh at the audacity , at the who 's who casting and the sheer insanity of it all .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 34,
+    "review": "i do n't have an i am sam clue .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 35,
+    "review": "if you liked the 1982 film then , you 'll still like it now .",
+    "true_label": "very_positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 36,
+    "review": "the plot grinds on with yawn-provoking dullness .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 37,
+    "review": "could the whole plan here have been to produce something that makes fatal attraction look like a classic by comparison ?",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 38,
+    "review": "matthew mcconaughey tries , and fails , to control the screen with swaggering machismo and over-the-top lunacy .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 39,
+    "review": "the noble tradition of men in drag hits an all-time low in sorority boys , whose makers apparently believe that women 's clothing can cover up any deficiency in acting , writing or direction .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 40,
+    "review": "a cockamamie tone poem pitched precipitously between swoony lyricism and violent catastrophe ... the most aggressively nerve-wracking and screamingly neurotic romantic comedy in cinema history .",
+    "true_label": "positive",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 41,
+    "review": "the overall effect is so completely inane that one would have to be mighty bored to even think of staying with this for more than , say , ten ... make that three minutes .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 42,
+    "review": "it 's a movie forged in the fires of chick flick hell .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 43,
+    "review": "like a south-of-the-border melrose place .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 44,
+    "review": "mocking kung fu pictures when they were a staple of exploitation theater programming was witty .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 45,
+    "review": "ranks among willams ' best screen work .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 46,
+    "review": "thoughtful , even stinging at times , and lots of fun .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 47,
+    "review": "although based on a real-life person , john , in the movie , is a rather dull person to be stuck with for two hours .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 48,
+    "review": "droll caper-comedy remake of `` big deal on madonna street '' that 's a sly , amusing , laugh-filled little gem in which the ultimate `` bellini '' begins to look like a `` real kaputschnik . ''",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 49,
+    "review": "the plot is very clever , but boyd weighs it down with too many characters and events , all intertwined and far too complicated to keep track of .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 50,
+    "review": "despite the authenticity of the trappings , the film is overblown in its plotting , hackneyed in its dialogue and anachronistic in its style .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 51,
+    "review": "not so much funny as aggressively sitcom-cute , it 's full of throwaway one-liners , not-quite jokes , and a determined tv amiability that allen personifies .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 52,
+    "review": "it would be hard to think of a recent movie that has worked this hard to achieve this little fun .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 53,
+    "review": "the cartoon that is n't really good enough to be on afternoon tv is now a movie that is n't really good enough to be in theaters .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 54,
+    "review": "an exciting and involving rock music doc , a smart and satisfying look inside that tumultuous world .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 55,
+    "review": "however clever nelson has been in providing variation within the confines of her structure and staging , the question remains whether this should , indeed , have been presented as a theatrical release...",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 56,
+    "review": "hip-hop has a history , and it 's a metaphor for this love story .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 57,
+    "review": "as with too many studio pics , plot mechanics get in the way of what should be the lighter-than-air adventure .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 58,
+    "review": "two hours of melodramatic musical married to two hours of underdog sports intrigue , if the picture also shares the weaknesses of both genres , more 's the pity .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 59,
+    "review": "fans of the tv series will be disappointed , and everyone else will be slightly bored .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 60,
+    "review": "greene delivers a typically solid performance in a role that is a bit of a departure from the noble characters he has played in the past , and he is matched by schweig , who carries the film on his br...",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 61,
+    "review": "the experience of watching blobby old-school cgi animation in this superlarge format is just surreal enough to be diverting .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 62,
+    "review": "i wonder what the reaction of israelis will be to this supposedly evenhanded presentation .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 63,
+    "review": "occasionally funny , always very colorful and enjoyably overblown in the traditional almodóvar style .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 64,
+    "review": "taken purely as an exercise in style , this oppressively gloomy techno-horror clambake is impossible to ignore .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 65,
+    "review": "with spy kids 2 : the island of lost dreams writer\\/director\\/producer robert rodriguez has cobbled together a film that feels like a sugar high gone awry .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 66,
+    "review": "lee jeong-hyang tells it so lovingly and films it so beautifully that i could n't help being captivated by it .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 67,
+    "review": "it 's neither as romantic nor as thrilling as it should be .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 68,
+    "review": "time changer may not be the most memorable cinema session but its profound self-evaluation message about our fragile existence and the absence of spiritual guidance should at least invade an abundance...",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 69,
+    "review": "the film provides some great insight into the neurotic mindset of all comics -- even those who have reached the absolute top of the game .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 70,
+    "review": "it ultimately stands forth as an important chronicle of the abuses of one of latin america 's most oppressive regimes .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 71,
+    "review": "alex nohe 's documentary plays like a travelogue for what mostly resembles a real-life , big-budget nc-17 version of tank girl .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 72,
+    "review": "here , thankfully , they are .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 73,
+    "review": "thrilling , provocative and darkly funny , this timely sci-fi mystery works on so many different levels that it not only invites , it demands repeated viewings .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 74,
+    "review": "a sudsy cautionary tale .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 75,
+    "review": "these are names to remember , in order to avoid them in the future .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 76,
+    "review": "the tone is balanced , reflective and reasonable .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 77,
+    "review": "this is a good movie in spurts , but when it does n't work , it 's at important times .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 78,
+    "review": "-lrb- nelson 's -rrb- movie about morally compromised figures leaves viewers feeling compromised , unable to find their way out of the fog and the ashes .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 79,
+    "review": "the movie stays afloat thanks to its hallucinatory production design .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 80,
+    "review": "makes s&m seem very romantic , and maggie gyllenhaal is a delight .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 81,
+    "review": "better at putting you to sleep than a sound machine .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 82,
+    "review": "when a film is created solely because it 's a marketable product , soulless and ugly movies like this are the result .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 83,
+    "review": "the movie 's ripe , enrapturing beauty will tempt those willing to probe its inscrutable mysteries .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 84,
+    "review": "` enigma ' is a good name for a movie this delibrately obtuse and unapproachable .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 85,
+    "review": "but if it is indeed a duty of art to reflect life , than leigh has created a masterful piece of artistry right here .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 86,
+    "review": "a thoughtful look at a painful incident that made headlines in 1995 .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 87,
+    "review": "attal mixes comedy with a serious exploration of ego and jealousy within a seemingly serene marriage .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 88,
+    "review": "the inherent strength of the material as well as the integrity of the filmmakers gives this coming-of-age story restraint as well as warmth .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "raw_response": "positive"
+  },
+  {
+    "id": 89,
+    "review": "a film so tedious that it is impossible to care whether that boast is true or not .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 90,
+    "review": "a stunning piece of visual poetry that will , hopefully , be remembered as one of the most important stories to be told in australia 's film history .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 91,
+    "review": "just like the deli sandwich : lots of ham , lots of cheese , with a sickly sweet coating to disguise its excrescence until just after -lrb- or during -rrb- consumption of its second half .",
+    "true_label": "neutral",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 92,
+    "review": "de niro may enjoy the same free ride from critics afforded to clint eastwood in the lazy bloodwork .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 93,
+    "review": "there is no insight into the anguish of heidi 's life -- only a depiction of pain , today 's version of greek tragedy , the talk-show guest decrying her fate .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "raw_response": "negative"
+  },
+  {
+    "id": 94,
+    "review": "lucas , take notes .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "raw_response": "neutral"
+  },
+  {
+    "id": 95,
+    "review": "desperately unfunny when it tries to makes us laugh and desperately unsuspenseful when it tries to make us jump out of our seats .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 96,
+    "review": "yeah , these flicks are just that damn good .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "raw_response": "very_positive"
+  },
+  {
+    "id": 97,
+    "review": "this may be the dumbest , sketchiest movie on record about an aspiring writer 's coming-of-age .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 98,
+    "review": "a movie far more cynical and lazy than anything a fictitious charlie kaufman might object to .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  },
+  {
+    "id": 99,
+    "review": "do n't waste your money .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "raw_response": "very_negative"
+  }
+]

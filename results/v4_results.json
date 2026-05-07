@@ -1,0 +1,802 @@
+[
+  {
+    "id": 0,
+    "review": "a 93-minute condensation of a 26-episode tv series , with all of the pitfalls of such you 'd expect .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review highlights expected \"pitfalls\" of condensing a series into a movie, indicating a negative outcome without extreme language.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 1,
+    "review": "the premise is overshadowed by the uberviolence of the clericks as this becomes just another kung-fu sci-fi movie with silly action sequences .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses negative terms like \"overshadowed\" and \"silly action sequences\" to criticize the movie, indicating disappointment with its execution.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 2,
+    "review": "this is a startling film that gives you a fascinating , albeit depressing view of iranian rural life close to the iraqi border .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review uses \"startling\" and \"fascinating\" (positive indicators) but also \"depressing\" (negative indicator), suggesting a mixed but impactful experience. The overall tone leans towards a strong, thought-provoking impression rather than outright liking or disliking.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 3,
+    "review": "but you 'll definitely want the t-shirt .",
+    "true_label": "neutral",
+    "predicted_label": "very_negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses a sarcastic or ironic tone, implying the merchandise is better than the movie itself, which is a strong negative sentiment without directly using overtly negative words.\nFinal answer: very_negative\nConfidence: 8"
+  },
+  {
+    "id": 4,
+    "review": "i tried to read the time on my watch .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "confidence": 2.0,
+    "raw_response": "Reasoning: The review is extremely short and contains no discernible sentiment indicators related to a movie. It appears to be a non-sequitur or unrelated statement.\nFinal answer: neutral\nConfidence: 2"
+  },
+  {
+    "id": 5,
+    "review": "... the gentle melding of drama and comedy makes `` what time is it there ? ''",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 2.0,
+    "raw_response": "Reasoning: The review is incomplete and lacks any clear sentiment indicators, making it impossible to classify.\nFinal answer: neutral\nConfidence: 2"
+  },
+  {
+    "id": 6,
+    "review": "u.s. audiences may find -lrb- attal and gainsbourg 's -rrb- unfamiliar personas give the film an intimate and quaint reality that is a little closer to human nature than what hollywood typically conco...",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review highlights \"intimate and quaint reality\" and a closeness to \"human nature\" as positive aspects compared to Hollywood's usual output. While not using extreme superlatives, the sentiment is clearly favorable and appreciative.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 7,
+    "review": "this is a raw and disturbing tale that took five years to make , and the trio 's absorbing narrative is a heart-wrenching showcase indeed .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong positive language like \"absorbing narrative,\" \"heart-wrenching showcase,\" and describes the tale as \"raw and disturbing\" which, in this context, implies a powerful and effective emotional impact. This points to enthusiastic praise.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 8,
+    "review": "one groan-inducing familiarity begets another .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"groan-inducing familiarity\" strongly indicates a negative experience, suggesting boredom and lack of originality. The repetition of this phrase intensifies the negative sentiment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 9,
+    "review": "you might not want to hang out with samantha , but you 'll probably see a bit of yourself in her unfinished story .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review suggests an audience might not \"want to hang out with\" the character but will \"see a bit of yourself in her unfinished story,\" indicating a mixed emotional response and a relatable narrative element.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 10,
+    "review": "nicely serves as an examination of a society in transition .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses \"nicely serves\" which is a moderate positive indicator, and the phrase \"examination of a society in transition\" is descriptive and factual rather than emotionally charged.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 11,
+    "review": "the story feels more like a serious read , filled with heavy doses of always enticing sayles dialogue .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses positive indicators like \"serious read\" and \"always enticing sayles dialogue\" without any negative sentiment, suggesting a favorable opinion.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 12,
+    "review": "gets under the skin of a man who has just lost his wife .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses a phrase that suggests an emotional connection and depth of character exploration (\"gets under the skin\"). This indicates a positive appraisal of the film's emotional impact and portrayal of a character's grief.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 13,
+    "review": "he just wants them to be part of the action , the wallpaper of his chosen reality .",
+    "true_label": "positive",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The phrase \"wallpaper of his chosen reality\" strongly suggests the characters are treated as background elements, lacking agency and importance, which indicates a critical and negative sentiment.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 14,
+    "review": "this is n't my favorite in the series , still i enjoyed it enough to recommend .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The reviewer explicitly states it's \"not my favorite\" but also \"enjoyed it enough to recommend,\" indicating a moderate positive sentiment with a slight reservation.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 15,
+    "review": "disturbingly superficial in its approach to the material .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses the intensifier \"disturbingly\" with the negative adjective \"superficial,\" indicating a strong negative reaction to the film's shallowness.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 16,
+    "review": "... a big , baggy , sprawling carnival of a movie , stretching out before us with little rhyme or reason .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses terms like \"big, baggy, sprawling carnival\" and \"little rhyme or reason\" to describe the movie. These phrases suggest a lack of structure and purpose, indicating a critical and disappointed tone.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 17,
+    "review": "an incredibly low-rent danish film , it brings a group of people together in a sweet and charming way , if a little convenient",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses positive descriptors like \"sweet\" and \"charming,\" but also includes negative qualifiers like \"incredibly low-rent\" and \"a little convenient,\" indicating a mixed but generally favorable sentiment.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 18,
+    "review": "diane lane shines in unfaithful .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"diane lane shines\" is a strong positive indicator, suggesting excellent performance. The brevity and lack of any negative remarks point to an enthusiastic endorsement.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 19,
+    "review": "you might not buy the ideas .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review expresses doubt about the film's \"ideas\" without offering further justification or strong emotional language. It's a brief, understated statement.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 20,
+    "review": "it might as well have been problem child iv .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses \"problem child iv\" as a comparison, implying the movie is a poorly made, unoriginal sequel. This indicates strong dissatisfaction and condemnation.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 21,
+    "review": "does what a fine documentary does best : it extends a warm invitation into an unfamiliar world , then illuminates it fully and allows the larger implications of the journey to sink in unobtrusively .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses positive phrases like \"fine documentary does best,\" \"warm invitation,\" and \"illuminates it fully,\" indicating a favorable opinion without extreme praise.\nFinal answer: positive\nConfidence: 9"
+  },
+  {
+    "id": 22,
+    "review": "too bad the former murphy brown does n't pop reese back .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses \"too bad\" which indicates disappointment, and \"doesn't pop\" suggests a lack of energy or excitement. This points towards a negative sentiment.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 23,
+    "review": "his characters are engaging , intimate and the dialogue is realistic and greatly moving .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strongly positive words like \"engaging,\" \"intimate,\" and \"greatly moving\" with no negative indicators.\nFinal answer: very_positive\nConfidence: 10"
+  },
+  {
+    "id": 24,
+    "review": "a beautiful and haunting examination of the stories we tell ourselves to make sense of the mundane horrors of the world .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strongly positive words like \"beautiful\" and \"haunting\" to describe the film's examination of its themes, indicating a very positive reception.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 25,
+    "review": "the tug-of-war at the core of beijing bicycle becomes weighed down with agonizing contrivances , overheated pathos and long , wistful gazes .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strongly negative terms like \"agonizing contrivances\" and \"overheated pathos\" to describe the film, indicating significant criticism and dissatisfaction.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 26,
+    "review": "as the story moves inexorably through its seven day timeframe , the picture becomes increasingly mesmerizing .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses the word \"mesmerizing\" which is a strong positive indicator, suggesting a deeply engaging and captivating experience. The phrase \"inexorably through its seven day timeframe\" also implies a building intensity, further supporting a strong positive sentiment.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 27,
+    "review": "an uneven film dealing with too many problems to be taken seriously .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses \"uneven\" and \"too many problems\" which are critical terms, but lacks extreme negative language, suggesting a moderate disappointment.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 28,
+    "review": "hey , who else needs a shower ?",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The user's comment is a rhetorical question implying a feeling of uncleanliness or discomfort, which strongly suggests a very negative reaction to whatever prompted the question.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 29,
+    "review": "theirs is a simple and heart-warming story , full of mirth that should charm all but the most cynical .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive sentiment indicators like \"heart-warming story\" and \"full of mirth,\" with the qualifier \"charm all but the most cynical\" suggesting a broadly appealing and enjoyable experience. This points towards a positive classification.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 30,
+    "review": "an offbeat , sometimes gross and surprisingly appealing animated film about the true meaning of the holidays .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses positive indicators like \"surprisingly appealing\" and \"true meaning,\" suggesting a favorable but not overwhelmingly enthusiastic opinion.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 31,
+    "review": "it is risky , intelligent , romantic and rapturous from start to finish .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strongly positive adjectives like \"risky,\" \"intelligent,\" \"romantic,\" and \"rapturous\" to describe the film, with the intensifier \"from start to finish\" indicating sustained enthusiasm.\nFinal answer: very_positive\nConfidence: 10"
+  },
+  {
+    "id": 32,
+    "review": "maybe it 's asking too much , but if a movie is truly going to inspire me , i want a little more than this .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The reviewer expresses a desire for more inspiration, indicating a lack of fulfillment from the movie. The phrase \"a little more than this\" suggests a moderate disappointment.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 33,
+    "review": "you wo n't believe much of it , but you will laugh at the audacity , at the who 's who casting and the sheer insanity of it all .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review highlights positive aspects like laughter, audacity, and insane casting, indicating enjoyment. The phrase \"you won't believe much of it\" suggests a level of outlandishness that contributes to the positive experience rather than a negative one.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 34,
+    "review": "i do n't have an i am sam clue .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses a colloquial phrase that implies a complete lack of understanding or engagement with the movie, suggesting a strong negative reaction.\nFinal answer: very_negative\nConfidence: 8"
+  },
+  {
+    "id": 35,
+    "review": "if you liked the 1982 film then , you 'll still like it now .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review indicates that those who enjoyed the original film will enjoy this one, suggesting a positive but not necessarily exceptional experience. There are no strong negative or extremely positive indicators.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 36,
+    "review": "the plot grinds on with yawn-provoking dullness .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"yawn-provoking dullness\" indicates extreme dissatisfaction and boredom, pointing towards a very negative sentiment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 37,
+    "review": "could the whole plan here have been to produce something that makes fatal attraction look like a classic by comparison ?",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses a rhetorical question implying the film is worse than \"Fatal Attraction,\" a film often viewed negatively, to express extreme disapproval. The comparison suggests a severe lack of quality.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 38,
+    "review": "matthew mcconaughey tries , and fails , to control the screen with swaggering machismo and over-the-top lunacy .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative indicators like \"fails\" and \"over-the-top lunacy\" to condemn the actor's performance, suggesting a strong negative reaction.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 39,
+    "review": "the noble tradition of men in drag hits an all-time low in sorority boys , whose makers apparently believe that women 's clothing can cover up any deficiency in acting , writing or direction .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative phrases like \"all-time low\" and criticizes multiple aspects (\"acting, writing or direction\") with clear condemnation.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 40,
+    "review": "a cockamamie tone poem pitched precipitously between swoony lyricism and violent catastrophe ... the most aggressively nerve-wracking and screamingly neurotic romantic comedy in cinema history .",
+    "true_label": "positive",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative language like \"aggressively nerve-wracking\" and \"screamingly neurotic,\" indicating intense criticism. While \"swoony lyricism\" suggests some positive aspects, the overwhelming tone is one of discomfort and condemnation.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 41,
+    "review": "the overall effect is so completely inane that one would have to be mighty bored to even think of staying with this for more than , say , ten ... make that three minutes .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strong negative indicators like \"completely inane\" and emphasizes extreme boredom, suggesting the movie is unbearable even for a short duration.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 42,
+    "review": "it 's a movie forged in the fires of chick flick hell .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The phrase \"chick flick hell\" is a highly negative idiom, implying the movie is extremely bad and belongs to a disliked genre in a derogatory way.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 43,
+    "review": "like a south-of-the-border melrose place .",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review uses a comparison that suggests a certain type of melodrama or drama, implying it might be entertaining in a guilty pleasure sort of way. There are no strongly positive or negative words, making the sentiment neutral.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 44,
+    "review": "mocking kung fu pictures when they were a staple of exploitation theater programming was witty .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive language like \"witty\" to describe the film's commentary on kung fu pictures, indicating a favorable opinion.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 45,
+    "review": "ranks among willams ' best screen work .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"ranks among Williams' best screen work\" indicates very high praise and suggests the movie is exceptional compared to other works by the same artist.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 46,
+    "review": "thoughtful , even stinging at times , and lots of fun .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive words like \"thoughtful,\" \"stinging\" (used here to imply a sharp, impactful quality, not necessarily negative), and \"fun.\" The combination suggests a well-made and enjoyable film with some depth.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 47,
+    "review": "although based on a real-life person , john , in the movie , is a rather dull person to be stuck with for two hours .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The reviewer finds the main character \"dull\" and the overall experience of being with him for two hours to be a negative one.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 48,
+    "review": "droll caper-comedy remake of `` big deal on madonna street '' that 's a sly , amusing , laugh-filled little gem in which the ultimate `` bellini '' begins to look like a `` real kaputschnik . ''",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive terms like \"droll,\" \"sly,\" \"amusing,\" and \"gem\" to describe the film, indicating a clearly positive sentiment without extreme language.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 49,
+    "review": "the plot is very clever , but boyd weighs it down with too many characters and events , all intertwined and far too complicated to keep track of .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses both positive (\"very clever\") and negative (\"weighs it down,\" \"too many characters and events,\" \"far too complicated\") sentiment indicators. The negative aspects seem to outweigh the positive, indicating a critical but not entirely condemning stance.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 50,
+    "review": "despite the authenticity of the trappings , the film is overblown in its plotting , hackneyed in its dialogue and anachronistic in its style .",
+    "true_label": "negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative words like \"overblown,\" \"hackneyed,\" and \"anachronistic\" to criticize the film's plot, dialogue, and style. There are no positive indicators, suggesting a clear and intense disapproval.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 51,
+    "review": "not so much funny as aggressively sitcom-cute , it 's full of throwaway one-liners , not-quite jokes , and a determined tv amiability that allen personifies .",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses negative indicators like \"not so much funny\" and \"aggressively sitcom-cute,\" and criticizes the humor as \"throwaway one-liners\" and \"not-quite jokes,\" indicating disappointment.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 52,
+    "review": "it would be hard to think of a recent movie that has worked this hard to achieve this little fun .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses phrases like \"hard to think of\" and \"achieve this little fun\" which strongly indicate a negative experience and a lack of enjoyment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 53,
+    "review": "the cartoon that is n't really good enough to be on afternoon tv is now a movie that is n't really good enough to be in theaters .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses phrases like \"isn't really good enough\" twice, indicating a consistent lack of quality and implying it's below standard for both television and cinema. This suggests a strong negative opinion.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 54,
+    "review": "an exciting and involving rock music doc , a smart and satisfying look inside that tumultuous world .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong positive indicators like \"exciting,\" \"involving,\" \"smart,\" and \"satisfying.\" There are no negative words or hedges, indicating a clearly positive sentiment.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 55,
+    "review": "however clever nelson has been in providing variation within the confines of her structure and staging , the question remains whether this should , indeed , have been presented as a theatrical release...",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review expresses doubt about the film's suitability for theatrical release despite acknowledging the director's cleverness. This indicates a critical stance but not outright condemnation.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 56,
+    "review": "hip-hop has a history , and it 's a metaphor for this love story .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review offers a metaphorical interpretation of the film's connection to hip-hop's history, lacking any explicit positive or negative sentiment indicators.\nFinal answer: neutral\nConfidence: 8"
+  },
+  {
+    "id": 57,
+    "review": "as with too many studio pics , plot mechanics get in the way of what should be the lighter-than-air adventure .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The phrase \"get in the way\" indicates a negative interference with the desired positive experience (\"lighter-than-air adventure\"). This suggests disappointment with how the plot hinders the film.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 58,
+    "review": "two hours of melodramatic musical married to two hours of underdog sports intrigue , if the picture also shares the weaknesses of both genres , more 's the pity .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses negative phrases like \"melodramatic musical,\" \"underdog sports intrigue,\" and \"weaknesses of both genres,\" with the intensifier \"more's the pity\" emphasizing disappointment.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 59,
+    "review": "fans of the tv series will be disappointed , and everyone else will be slightly bored .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses \"disappointed\" and \"slightly bored,\" indicating negative sentiment. The overall tone is critical and suggests a lack of enjoyment for both target audiences.\nFinal answer: negative\nConfidence: 8"
+  },
+  {
+    "id": 60,
+    "review": "greene delivers a typically solid performance in a role that is a bit of a departure from the noble characters he has played in the past , and he is matched by schweig , who carries the film on his br...",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review highlights a \"solid performance\" and states an actor \"carries the film,\" indicating positive attributes without extreme praise.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 61,
+    "review": "the experience of watching blobby old-school cgi animation in this superlarge format is just surreal enough to be diverting .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses \"surreal enough to be diverting,\" which indicates a mild, almost amused, positive sentiment. While the CGI is described as \"blobby old-school,\" the overall experience is framed as entertaining.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 62,
+    "review": "i wonder what the reaction of israelis will be to this supposedly evenhanded presentation .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review expresses skepticism and poses a question about the reception, implying doubt about the supposed \"evenhandedness.\" There are no strong positive or negative emotional indicators.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 63,
+    "review": "occasionally funny , always very colorful and enjoyably overblown in the traditional almodóvar style .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive indicators like \"funny,\" \"colorful,\" and \"enjoyably overblown,\" which are further amplified by \"always\" and the reference to a renowned director's \"traditional style,\" suggesting a clear liking for the film's specific aesthetic.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 64,
+    "review": "taken purely as an exercise in style , this oppressively gloomy techno-horror clambake is impossible to ignore .",
+    "true_label": "neutral",
+    "predicted_label": "very_negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses strong negative descriptors like \"oppressively gloomy\" and \"clambake,\" indicating a significant dislike. While \"impossible to ignore\" suggests it has some impact, the overall tone is clearly critical.\nFinal answer: very_negative\nConfidence: 8"
+  },
+  {
+    "id": 65,
+    "review": "with spy kids 2 : the island of lost dreams writer\\/director\\/producer robert rodriguez has cobbled together a film that feels like a sugar high gone awry .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses negative indicators like \"cobbled together\" and \"sugar high gone awry,\" indicating disappointment and a lack of quality.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 66,
+    "review": "lee jeong-hyang tells it so lovingly and films it so beautifully that i could n't help being captivated by it .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strong positive indicators like \"lovingly\" and \"beautifully\" coupled with the phrase \"couldn't help being captivated,\" indicating a high degree of positive emotional response.\nFinal answer: very_positive\nConfidence: 10"
+  },
+  {
+    "id": 67,
+    "review": "it 's neither as romantic nor as thrilling as it should be .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses negative comparative phrases (\"neither as romantic nor as thrilling as it should be\"), indicating a lack of desired qualities and a clear disappointment.\nFinal answer: negative\nConfidence: 9"
+  },
+  {
+    "id": 68,
+    "review": "time changer may not be the most memorable cinema session but its profound self-evaluation message about our fragile existence and the absence of spiritual guidance should at least invade an abundance...",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses phrases like \"not the most memorable cinema session\" which indicates a lack of strong positive sentiment, but it highlights a \"profound self-evaluation message\" and its potential to \"invade an abundance of mindsets,\" suggesting a positive impact. The overall tone leans towards appreciation for the film's message despite acknowledging it's not a groundbreaking cinematic experience.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 69,
+    "review": "the film provides some great insight into the neurotic mindset of all comics -- even those who have reached the absolute top of the game .",
+    "true_label": "neutral",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses positive language like \"great insight\" and focuses on a positive aspect of the film's subject matter, indicating a favorable but not overwhelmingly enthusiastic opinion.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 70,
+    "review": "it ultimately stands forth as an important chronicle of the abuses of one of latin america 's most oppressive regimes .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review highlights the film as an \"important chronicle\" and its subject matter as an \"oppressive regime,\" indicating significant merit and thematic weight without explicit emotional descriptors. This points to a neutral classification, focusing on the film's significance.\nFinal answer: neutral\nConfidence: 7"
+  },
+  {
+    "id": 71,
+    "review": "alex nohe 's documentary plays like a travelogue for what mostly resembles a real-life , big-budget nc-17 version of tank girl .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The review uses the phrase \"big-budget nc-17 version of tank girl\" which, while descriptive, implies a certain level of adult themes and potentially chaotic or over-the-top content, making it neither overtly positive nor negative.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 72,
+    "review": "here , thankfully , they are .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 1.0,
+    "raw_response": "Reasoning: The review is extremely short and offers no discernible sentiment or descriptive language. It's impossible to determine the reviewer's opinion.\nFinal answer: neutral\nConfidence: 1"
+  },
+  {
+    "id": 73,
+    "review": "thrilling , provocative and darkly funny , this timely sci-fi mystery works on so many different levels that it not only invites , it demands repeated viewings .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strong positive adjectives like \"thrilling,\" \"provocative,\" and \"darkly funny,\" further amplified by the phrase \"works on so many different levels\" and the strong recommendation for \"repeated viewings.\"\nFinal answer: very_positive\nConfidence: 10"
+  },
+  {
+    "id": 74,
+    "review": "a sudsy cautionary tale .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 6.0,
+    "raw_response": "Reasoning: The phrase \"sudsy cautionary tale\" is somewhat ambiguous and doesn't convey strong positive or negative emotion. \"Sudsy\" could imply lightheartedness or melodrama, and \"cautionary tale\" suggests a lesson learned but not necessarily a negative viewing experience.\nFinal answer: neutral\nConfidence: 6"
+  },
+  {
+    "id": 75,
+    "review": "these are names to remember , in order to avoid them in the future .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses the phrase \"avoid them in the future,\" which is a strong indicator of negative sentiment. The implication is that the movie was so bad it should be actively avoided, suggesting extreme displeasure.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 76,
+    "review": "the tone is balanced , reflective and reasonable .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses positive words like \"balanced,\" \"reflective,\" and \"reasonable\" to describe the tone, indicating a positive reception without strong enthusiasm.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 77,
+    "review": "this is a good movie in spurts , but when it does n't work , it 's at important times .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses \"good\" which is positive, but immediately qualifies it with \"in spurts\" and \"when it doesn't work, it's at important times,\" indicating significant flaws that undermine the positive aspects. This suggests a mixed but leaning negative sentiment.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 78,
+    "review": "-lrb- nelson 's -rrb- movie about morally compromised figures leaves viewers feeling compromised , unable to find their way out of the fog and the ashes .",
+    "true_label": "neutral",
+    "predicted_label": "very_negative",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses negative imagery like \"morally compromised figures,\" \"unable to find their way out,\" \"fog,\" and \"ashes,\" suggesting a deeply unpleasant and unresolved viewing experience.\nFinal answer: very_negative\nConfidence: 8"
+  },
+  {
+    "id": 79,
+    "review": "the movie stays afloat thanks to its hallucinatory production design .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses \"stays afloat\" which suggests it's not actively sinking but also not excelling, and \"hallucinatory production design\" is a positive descriptor for a specific element. This indicates a mixed but leaning positive sentiment due to the praise for the design.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 80,
+    "review": "makes s&m seem very romantic , and maggie gyllenhaal is a delight .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 8.0,
+    "raw_response": "Reasoning: The review uses positive indicators like \"delight\" and suggests a positive portrayal (\"makes s&m seem very romantic\"). While the subject matter is intense, the sentiment expressed is clearly favorable.\nFinal answer: positive\nConfidence: 8"
+  },
+  {
+    "id": 81,
+    "review": "better at putting you to sleep than a sound machine .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The phrase \"better at putting you to sleep\" strongly indicates boredom and a negative viewing experience, with \"than a sound machine\" amplifying the criticism.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 82,
+    "review": "when a film is created solely because it 's a marketable product , soulless and ugly movies like this are the result .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strong negative language like \"soulless\" and \"ugly,\" directly linking the film's creation to being a \"marketable product\" which implies a lack of artistic merit and results in a \"very negative\" outcome.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 83,
+    "review": "the movie 's ripe , enrapturing beauty will tempt those willing to probe its inscrutable mysteries .",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strongly positive words like \"ripe,\" \"enrapturing beauty,\" and \"tempt\" to describe the movie, suggesting a deeply positive and captivating experience. There are no negative indicators present.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 84,
+    "review": "` enigma ' is a good name for a movie this delibrately obtuse and unapproachable .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses negative descriptors like \"deliberately obtuse\" and \"unapproachable\" which strongly condemn the film's accessibility, indicating a very negative sentiment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 85,
+    "review": "but if it is indeed a duty of art to reflect life , than leigh has created a masterful piece of artistry right here .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses the strong positive indicator \"masterful piece of artistry\" and connects it to art's purpose, indicating enthusiastic praise.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 86,
+    "review": "a thoughtful look at a painful incident that made headlines in 1995 .",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses the phrase \"thoughtful look\" which indicates a positive appreciation for the film's approach, and \"painful incident\" acknowledges the subject matter without being overly critical of the film itself. There are no strong negative or overly enthusiastic positive indicators.\nFinal answer: positive\nConfidence: 7"
+  },
+  {
+    "id": 87,
+    "review": "attal mixes comedy with a serious exploration of ego and jealousy within a seemingly serene marriage .",
+    "true_label": "positive",
+    "predicted_label": "neutral",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review describes the movie's content factually, noting the mixing of genres and thematic elements without expressing any personal opinion or emotional response.\nFinal answer: neutral\nConfidence: 10"
+  },
+  {
+    "id": 88,
+    "review": "the inherent strength of the material as well as the integrity of the filmmakers gives this coming-of-age story restraint as well as warmth .",
+    "true_label": "very_positive",
+    "predicted_label": "positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses positive indicators like \"strength,\" \"integrity,\" \"restraint,\" and \"warmth\" with no negative sentiment, indicating a clear appreciation for the film.\nFinal answer: positive\nConfidence: 9"
+  },
+  {
+    "id": 89,
+    "review": "a film so tedious that it is impossible to care whether that boast is true or not .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"so tedious\" strongly indicates a negative experience, and the inability to \"care\" about the film's subject amplifies this negative sentiment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 90,
+    "review": "a stunning piece of visual poetry that will , hopefully , be remembered as one of the most important stories to be told in australia 's film history .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses extremely strong positive language like \"stunning piece of visual poetry\" and \"most important stories,\" indicating enthusiastic praise.\nFinal answer: very_positive\nConfidence: 10"
+  },
+  {
+    "id": 91,
+    "review": "just like the deli sandwich : lots of ham , lots of cheese , with a sickly sweet coating to disguise its excrescence until just after -lrb- or during -rrb- consumption of its second half .",
+    "true_label": "neutral",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative imagery (\"sickly sweet coating to disguise its excrescence\") to express extreme disgust with the movie, indicating a very negative sentiment.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 92,
+    "review": "de niro may enjoy the same free ride from critics afforded to clint eastwood in the lazy bloodwork .",
+    "true_label": "very_negative",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses \"lazy bloodwork\" to criticize the film, implying a lack of effort and quality. The comparison to Clint Eastwood suggests a perceived decline in critical standards.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 93,
+    "review": "there is no insight into the anguish of heidi 's life -- only a depiction of pain , today 's version of greek tragedy , the talk-show guest decrying her fate .",
+    "true_label": "neutral",
+    "predicted_label": "negative",
+    "confidence": 7.0,
+    "raw_response": "Reasoning: The review uses negative terms like \"no insight,\" \"anguish,\" and \"pain\" while comparing the film unfavorably to \"greek tragedy\" and \"talk-show guest.\" The sentiment is critical and dismissive.\nFinal answer: negative\nConfidence: 7"
+  },
+  {
+    "id": 94,
+    "review": "lucas , take notes .",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "confidence": 2.0,
+    "raw_response": "Reasoning: This review is extremely short and offers no specific details or sentiment indicators. It's impossible to determine the reviewer's feelings about the movie.\nFinal answer: neutral\nConfidence: 2"
+  },
+  {
+    "id": 95,
+    "review": "desperately unfunny when it tries to makes us laugh and desperately unsuspenseful when it tries to make us jump out of our seats .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses strong negative descriptors like \"desperately unfunny\" and \"desperately unsuspenseful\" to express a complete lack of enjoyment in both comedic and suspenseful aspects, indicating extreme disappointment.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 96,
+    "review": "yeah , these flicks are just that damn good .",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses the intensifier \"damn\" and the adjective \"good\" to express strong approval, indicating a very positive sentiment.\nFinal answer: very_positive\nConfidence: 9"
+  },
+  {
+    "id": 97,
+    "review": "this may be the dumbest , sketchiest movie on record about an aspiring writer 's coming-of-age .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 10.0,
+    "raw_response": "Reasoning: The review uses extreme negative language such as \"dumbest\" and \"sketchiest\" to condemn the movie, indicating a very negative sentiment.\nFinal answer: very_negative\nConfidence: 10"
+  },
+  {
+    "id": 98,
+    "review": "a movie far more cynical and lazy than anything a fictitious charlie kaufman might object to .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The review uses strong negative phrasing like \"cynical and lazy\" and directly contrasts it with a creator known for thoughtful work, indicating strong disapproval.\nFinal answer: very_negative\nConfidence: 9"
+  },
+  {
+    "id": 99,
+    "review": "do n't waste your money .",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "confidence": 9.0,
+    "raw_response": "Reasoning: The phrase \"don't waste your money\" is a strong indicator of negative sentiment and direct disapproval, suggesting the reviewer found the product or experience to be of poor value.\nFinal answer: very_negative\nConfidence: 9"
+  }
+]

@@ -1,0 +1,29 @@
+Classify the following movie review into exactly one of these 5 categories:
+
+- very_negative: extremely negative, intense disgust or strong condemnation
+- negative: clearly disappointed or critical, but moderate
+- neutral: balanced, mixed, factual, or no clear sentiment
+- positive: clearly liked it, moderate praise
+- very_positive: enthusiastic praise, exceptional, masterpiece-level
+
+To classify accurately, follow these reasoning steps:
+
+Step 1: Identify the key sentiment indicators (positive words, negative words, intensifiers, hedges, sarcasm, comparisons).
+Step 2: Assess the INTENSITY of the sentiment. Is it mild, moderate, or extreme?
+Step 3: Check for mixed signals (does the reviewer praise some aspects while criticizing others?). If mixed and balanced, lean toward neutral.
+Step 4: Make your final classification based on this analysis.
+
+Important guidelines:
+- Words like "fine", "decent", "enjoyable", "solid" usually mean positive (not very_positive).
+- Words like "shines", "stunning", "masterpiece", "remarkable" usually mean very_positive.
+- Words like "weak", "disappointing", "mediocre" usually mean negative (not very_negative).
+- Words like "awful", "dreadful", "painful", "yawn-provoking" usually mean very_negative.
+- A short review with no strong emotion is usually neutral.
+
+Output format (strict):
+Reasoning: [brief 1-2 sentence analysis]
+Final answer: [category name]
+
+Review: {review}
+
+Answer:

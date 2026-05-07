@@ -1,0 +1,32 @@
+Classify the following movie review into exactly one of these 5 categories based on its sentiment:
+
+- very_negative: extremely negative, strong negative emotion, terrible
+- negative: clearly disappointed or critical, but moderate
+- neutral: balanced, mixed, factual, or no clear sentiment
+- positive: clearly liked it, moderate praise
+- very_positive: enthusiastic praise, exceptional, masterpiece-level
+
+Pay attention to intensity words like "shines", "stunning", "masterpiece" (very_positive), "fine", "decent", "enjoyable" (positive), "disappointing", "weak" (negative), "awful", "dreadful", "yawn-provoking" (very_negative).
+
+Here are some examples:
+
+Review: "an absolute masterpiece that will move you to tears."
+Answer: very_positive
+
+Review: "a solid, enjoyable film with good performances."
+Answer: positive
+
+Review: "the movie has its moments but never quite comes together."
+Answer: neutral
+
+Review: "predictable plot and weak character development."
+Answer: negative
+
+Review: "a complete waste of time, painfully boring from start to finish."
+Answer: very_negative
+
+Now classify this review. Reply with ONLY the category name (one word, lowercase, with underscores). No explanation.
+
+Review: {review}
+
+Answer:
