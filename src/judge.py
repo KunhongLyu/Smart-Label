@@ -146,5 +146,6 @@ if __name__ == "__main__":
     run_judging(
         labeler_results_path="results/v4_results.json",
         prompt_path="prompts/judge.txt",
-        output_path="results/v4_judged.json",
+        output_path="results/v4_judged_stronger.json",
+        model_name="gemini-2.5-flash",
     )
