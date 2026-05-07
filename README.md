@@ -35,6 +35,8 @@ Build a small but realistic data labeling pipeline that mirrors how production s
 
 **Top-line takeaway:** Prompt engineering alone improved accuracy by 6 absolute points (12% relative) and Macro F1 by 16% relative. Adding an LLM-as-Judge layer **degraded** overall accuracy.
 
+![Prompt iteration performance](figures/fig1_prompt_iteration.png)
+
 ---
 
 ## 🔍 Key Findings
@@ -53,6 +55,8 @@ The headline accuracy gain from V1 to V2 was just 1 point, but the underlying be
 
 V1 over-amplified moderate sentiment to extreme classes. V2 reduced this bias by exposing the model to mid-intensity examples in-context. Macro F1 improved 7% (0.464 → 0.495), confirming that **headline accuracy can hide important shifts in class-level behavior**.
 
+![Confusion matrices](figures/fig2_confusion_matrices.png)
+
 ### Finding 2: Confidence calibration is unreliable in the middle range
 
 V4 asked the model to output a confidence score (1–10) alongside its prediction. The expected pattern was monotonic: higher confidence, higher accuracy. The actual data was non-monotonic:
@@ -65,6 +69,8 @@ V4 asked the model to output a confidence score (1–10) alongside its predictio
 | 1–4 (low) | 4 | 75% |
 
 The model is reasonably calibrated at the extremes (very high → more accurate, low → small but observable signal), but **mid-range confidence values are uninformative**. A practical implication: setting a single confidence threshold for human review is inefficient — the medium bucket carries the most uncertainty but the worst signal.
+
+![Confidence calibration](figures/fig3_confidence_calibration.png)
 
 ### Finding 3 (the headline finding): A same-model LLM-as-Judge degrades quality
 
@@ -95,6 +101,8 @@ To test whether the issue was correlated errors between same-tier models, the ex
 The stronger judge approved fewer samples (71 vs. 80) and its APPROVE bucket was indeed more accurate (56% vs. 50%) — a small but real improvement in selectivity. However, when it overrode the labeler, its replacement labels were **still wrong more often than the original ones** (38% vs. 48%).
 
 Final pipeline accuracy with strong judge: 51% — better than the lite judge (49%) but still **below V4 alone (54%)**.
+
+![Judge effectiveness](figures/fig4_judge_effectiveness.png)
 
 ### Why the Judge fails
 
@@ -143,6 +151,11 @@ smart-label/
 │   └── v4_judged_stronger.json # Judge with stronger model
 └── notebooks/
     └── analysis.ipynb          # Visualizations + per-class breakdowns
+└── figures/
+    ├── fig1_prompt_iteration.png
+    ├── fig2_confusion_matrices.png
+    ├── fig3_confidence_calibration.png
+    └── fig4_judge_effectiveness.png
 ```
 
 ---
